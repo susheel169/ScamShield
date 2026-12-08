@@ -1,0 +1,16 @@
+name: Verify release
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build production image
+        run: docker build --pull --tag scamshield:test .
+      - name: Run offline checks with the free-instance memory budget
+        run: |
+          docker run --rm --network none --read-only --tmpfs /tmp:size=32m \
+            --memory=512m --cpus=0.5 -v "$PWD/deploy/container-smoke.py:/tmp/check.py:ro" \
+            scamshield:test python /tmp/check.py

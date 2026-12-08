@@ -1,0 +1,332 @@
+{
+  "sms": {
+    "source_rows": 5574,
+    "invalid": 0,
+    "duplicate_rows": 415,
+    "conflicting_keys_removed": 0,
+    "usable": 5159,
+    "distinct_groups": 5006,
+    "groups_per_split": [
+      3535,
+      713,
+      758
+    ],
+    "overlap": 0,
+    "labels": [
+      "ham",
+      "spam"
+    ],
+    "validation_candidates": {
+      "logistic": {
+        "confusion_matrix": [
+          [
+            635,
+            2
+          ],
+          [
+            12,
+            92
+          ]
+        ],
+        "false_positive_rate": 0.0031397174254317113,
+        "false_negative_rate": 0.11538461538461539,
+        "report": {
+          "ham": {
+            "precision": 0.98145285935085,
+            "recall": 0.9968602825745683,
+            "f1-score": 0.9890965732087228,
+            "support": 637.0
+          },
+          "spam": {
+            "precision": 0.9787234042553191,
+            "recall": 0.8846153846153846,
+            "f1-score": 0.9292929292929293,
+            "support": 104.0
+          },
+          "accuracy": 0.9811066126855601,
+          "macro avg": {
+            "precision": 0.9800881318030845,
+            "recall": 0.9407378335949764,
+            "f1-score": 0.9591947512508261,
+            "support": 741.0
+          },
+          "weighted avg": {
+            "precision": 0.9810697779339335,
+            "recall": 0.9811066126855601,
+            "f1-score": 0.9807030793258045,
+            "support": 741.0
+          }
+        }
+      },
+      "linear_svm": {
+        "confusion_matrix": [
+          [
+            636,
+            1
+          ],
+          [
+            10,
+            94
+          ]
+        ],
+        "false_positive_rate": 0.0015698587127158557,
+        "false_negative_rate": 0.09615384615384616,
+        "report": {
+          "ham": {
+            "precision": 0.9845201238390093,
+            "recall": 0.9984301412872841,
+            "f1-score": 0.9914263445050663,
+            "support": 637.0
+          },
+          "spam": {
+            "precision": 0.9894736842105263,
+            "recall": 0.9038461538461539,
+            "f1-score": 0.9447236180904522,
+            "support": 104.0
+          },
+          "accuracy": 0.9851551956815114,
+          "macro avg": {
+            "precision": 0.9869969040247678,
+            "recall": 0.951138147566719,
+            "f1-score": 0.9680749812977593,
+            "support": 741.0
+          },
+          "weighted avg": {
+            "precision": 0.9852153603823801,
+            "recall": 0.9851551956815114,
+            "f1-score": 0.9848715758854713,
+            "support": 741.0
+          }
+        }
+      }
+    },
+    "selected": "linear_svm",
+    "test": {
+      "confusion_matrix": [
+        [
+          683,
+          2
+        ],
+        [
+          10,
+          82
+        ]
+      ],
+      "false_positive_rate": 0.00291970802919708,
+      "false_negative_rate": 0.10869565217391304,
+      "report": {
+        "ham": {
+          "precision": 0.9855699855699855,
+          "recall": 0.997080291970803,
+          "f1-score": 0.9912917271407837,
+          "support": 685.0
+        },
+        "spam": {
+          "precision": 0.9761904761904762,
+          "recall": 0.8913043478260869,
+          "f1-score": 0.9318181818181818,
+          "support": 92.0
+        },
+        "accuracy": 0.9845559845559846,
+        "macro avg": {
+          "precision": 0.9808802308802309,
+          "recall": 0.944192319898445,
+          "f1-score": 0.9615549544794828,
+          "support": 777.0
+        },
+        "weighted avg": {
+          "precision": 0.9844594130308417,
+          "recall": 0.9845559845559846,
+          "f1-score": 0.9842498144384938,
+          "support": 777.0
+        }
+      }
+    },
+    "seed": 4103,
+    "source_url": "https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip",
+    "archive_sha256": "1587ea43e58e82b14ff1f5425c88e17f8496bfcdb67a583dbff9eefaf9963ce3",
+    "version": "2026.12-v1",
+    "split_class_counts": {
+      "train": [
+        3195,
+        446
+      ],
+      "validation": [
+        637,
+        104
+      ],
+      "test": [
+        685,
+        92
+      ]
+    },
+    "artifact_bytes": 316502,
+    "artifact_sha256": "410d4c2df449d9b396dd4fa17a8bacf5fa97f2ad4ffc07f67604fe162c28cb76",
+    "inference_parity_cases": 777
+  },
+  "url": {
+    "source_rows": 235795,
+    "invalid": 9,
+    "duplicate_rows": 1107,
+    "conflicting_keys_removed": 1,
+    "usable": 234678,
+    "distinct_groups": 197702,
+    "groups_per_split": [
+      138219,
+      29727,
+      29756
+    ],
+    "overlap": 0,
+    "labels": [
+      "legitimate",
+      "phishing"
+    ],
+    "validation_candidates": {
+      "logistic": {
+        "confusion_matrix": [
+          [
+            20230,
+            96
+          ],
+          [
+            586,
+            15752
+          ]
+        ],
+        "false_positive_rate": 0.004723014857817573,
+        "false_negative_rate": 0.03586730321948831,
+        "report": {
+          "legitimate": {
+            "precision": 0.97184857801691,
+            "recall": 0.9952769851421824,
+            "f1-score": 0.9834232657624812,
+            "support": 20326.0
+          },
+          "phishing": {
+            "precision": 0.993942453306411,
+            "recall": 0.9641326967805117,
+            "f1-score": 0.9788106630211894,
+            "support": 16338.0
+          },
+          "accuracy": 0.98139864717434,
+          "macro avg": {
+            "precision": 0.9828955156616606,
+            "recall": 0.9797048409613471,
+            "f1-score": 0.9811169643918353,
+            "support": 36664.0
+          },
+          "weighted avg": {
+            "precision": 0.9816939231641899,
+            "recall": 0.98139864717434,
+            "f1-score": 0.9813678243598185,
+            "support": 36664.0
+          }
+        }
+      },
+      "linear_svm": {
+        "confusion_matrix": [
+          [
+            20246,
+            80
+          ],
+          [
+            626,
+            15712
+          ]
+        ],
+        "false_positive_rate": 0.003935845714847978,
+        "false_negative_rate": 0.038315583302729835,
+        "report": {
+          "legitimate": {
+            "precision": 0.9700076657723266,
+            "recall": 0.996064154285152,
+            "f1-score": 0.9828632457886305,
+            "support": 20326.0
+          },
+          "phishing": {
+            "precision": 0.9949341438703141,
+            "recall": 0.9616844166972701,
+            "f1-score": 0.9780267662620604,
+            "support": 16338.0
+          },
+          "accuracy": 0.9807440541130265,
+          "macro avg": {
+            "precision": 0.9824709048213203,
+            "recall": 0.9788742854912111,
+            "f1-score": 0.9804450060253455,
+            "support": 36664.0
+          },
+          "weighted avg": {
+            "precision": 0.9811152590290614,
+            "recall": 0.9807440541130265,
+            "f1-score": 0.9807080417054672,
+            "support": 36664.0
+          }
+        }
+      }
+    },
+    "selected": "logistic",
+    "test": {
+      "confusion_matrix": [
+        [
+          20187,
+          96
+        ],
+        [
+          572,
+          14419
+        ]
+      ],
+      "false_positive_rate": 0.00473302765863038,
+      "false_negative_rate": 0.038156227069575076,
+      "report": {
+        "legitimate": {
+          "precision": 0.9724456862083916,
+          "recall": 0.9952669723413696,
+          "f1-score": 0.9837239900589639,
+          "support": 20283.0
+        },
+        "phishing": {
+          "precision": 0.9933861522562866,
+          "recall": 0.9618437729304249,
+          "f1-score": 0.9773605368399647,
+          "support": 14991.0
+        },
+        "accuracy": 0.9810625389805523,
+        "macro avg": {
+          "precision": 0.9829159192323391,
+          "recall": 0.9785553726358973,
+          "f1-score": 0.9805422634494643,
+          "support": 35274.0
+        },
+        "weighted avg": {
+          "precision": 0.9813451171355332,
+          "recall": 0.9810625389805523,
+          "f1-score": 0.9810196036211907,
+          "support": 35274.0
+        }
+      }
+    },
+    "seed": 4103,
+    "source_url": "https://archive.ics.uci.edu/static/public/967/phiusiil+phishing+url+dataset.zip",
+    "archive_sha256": "0a639fd03aea6308c5b1c10c92aa23c2ce1505447a9137271865cd0badc9a59a",
+    "version": "2026.12-v1",
+    "split_class_counts": {
+      "train": [
+        94240,
+        68500
+      ],
+      "validation": [
+        20326,
+        16338
+      ],
+      "test": [
+        20283,
+        14991
+      ]
+    },
+    "artifact_bytes": 1373,
+    "artifact_sha256": "60692ea9f388b473d9706fd3a09f05ac6c2e72c221a8071a3c18dd0942dfb70b",
+    "inference_parity_cases": 35274
+  }
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "url",
+    "name": "URL scanner",
+    "short": "URLs",
+    "kind": "url",
+    "phase": 2,
+    "description": "Examine a website address for signs of impersonation.",
+    "label": "Website address",
+    "placeholder": "https://example.com"
+  },
+  {
+    "id": "message",
+    "name": "Message analyzer",
+    "short": "Messages",
+    "kind": "text",
+    "phase": 2,
+    "description": "Review the wording of an SMS or WhatsApp message.",
+    "label": "Message excerpt",
+    "placeholder": "Paste a short, redacted message…"
+  },
+  {
+    "id": "email",
+    "name": "Email phishing analyzer",
+    "short": "Emails",
+    "kind": "text",
+    "phase": 2,
+    "description": "Review an email excerpt for suspicious requests.",
+    "label": "Email excerpt",
+    "placeholder": "Paste the relevant lines without personal details…"
+  },
+  {
+    "id": "job",
+    "name": "Job offer analyzer",
+    "short": "Job offers",
+    "kind": "text",
+    "phase": 2,
+    "description": "Examine recruitment claims and payment requests.",
+    "label": "Offer excerpt",
+    "placeholder": "Paste a redacted excerpt from the offer…"
+  },
+  {
+    "id": "upi",
+    "name": "UPI fraud analyzer",
+    "short": "UPI requests",
+    "kind": "text",
+    "phase": 2,
+    "description": "Review the wording around a payment request.",
+    "label": "Payment request excerpt",
+    "placeholder": "Describe the request without sharing financial details…"
+  },
+  {
+    "id": "screenshot",
+    "name": "Screenshot analyzer",
+    "short": "Screenshots",
+    "kind": "file",
+    "phase": 3,
+    "description": "Extract printed text with local OCR and inspect readable requests.",
+    "label": "Screenshot",
+    "placeholder": ""
+  },
+  {
+    "id": "qr",
+    "name": "QR code scanner",
+    "short": "QR codes",
+    "kind": "file",
+    "phase": 3,
+    "description": "Inspect a QR image without following its destination.",
+    "label": "QR code image",
+    "placeholder": ""
+  }
+]

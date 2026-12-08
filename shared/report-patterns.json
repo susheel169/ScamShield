@@ -1,0 +1,9 @@
+{
+  "credential_request": "Request for a password, PIN or OTP",
+  "upfront_fee": "Upfront fee or deposit",
+  "impersonation": "Impersonation of a person or organisation",
+  "payment_redirect": "Payment or refund redirection",
+  "fake_reward": "Prize or investment promise",
+  "account_threat": "Account suspension or service threat",
+  "suspicious_link": "Misleading link or QR destination"
+}

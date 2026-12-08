@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: scamshield
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/v1/health/ready
+    envVars:
+      - key: SCAMSHIELD_SECRET
+        generateValue: true
+      - key: SCAMSHIELD_DB_HOST
+        sync: false
+      - key: SCAMSHIELD_DB_PASSWORD
+        sync: false
+      - key: SCAMSHIELD_DB_USER
+        value: scamshield_runtime
+      - key: SCAMSHIELD_DB_NAME
+        value: scamshield
+      - key: SCAMSHIELD_DB_PORT
+        value: "5432"
+      - key: SCAMSHIELD_DB_SSLMODE
+        value: verify-full
+      - key: SCAMSHIELD_DB_CA
+        value: /etc/ssl/certs/ca-certificates.crt
+      - key: SCAMSHIELD_ENV
+        value: production
+      - key: SCAMSHIELD_OCR_LANGUAGES
+        value: eng
